@@ -1,0 +1,166 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+.container {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "body body"
+    "footer footer";
+  grid-template-rows: 1.5fr 2.5fr 1.5fr;
+  gap: 10px;
+  padding: 26px;
+  margin: 0;
+  background-color: #c2ffd6;
+  border: 8px solid green;
+  height: 100vh;
+  width: 100vw;
+  box-sizing: border-box;
+}
+.container div {
+  padding: 10px;
+}
+.container div.header {
+  grid-area: header;
+  display: grid;
+  gap: 5px;
+  margin: 7px;
+  border: 7px solid blue;
+  background-color: #add8e6;
+  grid-template-areas: "hbox1 hbox2 hbox3";                      
+  grid-template-columns: 1fr 1fr 1fr; 
+}
+.container div.hbox1 {
+  margin: 17px;
+  margin-left: 20px;
+  margin-right: 0px;
+  grid-area: hbox1;
+  border: 7px solid #f78273;
+  background-color: #fcdab9;
+}
+.container div.hbox2 {
+  margin: 17px;
+  margin-left: 15px;
+  margin-right: 0px;
+  grid-area: hbox2;
+  border: 7px solid #f78273;
+  background-color: #fcdab9;
+  display: grid;
+  grid-template-areas: "pbox1 pbox2";                      
+  grid-template-columns: 1fr 1fr;
+  padding: 10px;
+  
+}
+.container div.pbox1 {
+  grid-area: pbox1;
+  border: 8px solid red;
+  background-color: #fac0cb;
+  font-size: 40px;
+  text-align: center;
+  line-height: 70px;
+}
+.container div.pbox2 {
+  grid-area: pbox2;
+  border: 8px solid red;
+  background-color: #fac0cb;
+  font-size: 40px;
+  text-align: center;
+  line-height: 70px;
+}
+.container div.hbox3 {
+  margin-left: 20px;
+  margin-right: 0px;
+  margin: 17px;
+  grid-area: hbox3;
+  border: 7px solid #f78273;
+  background-color: #fcdab9;
+}
+.container div.body{
+  grid-area: body;
+  display: grid;
+  grid-template-areas: "right left";  
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin: 7px;
+  margin-top: 17px;
+  padding: 0;
+  height: 370px;
+}
+.container div.right {
+  grid-area: right;
+  border: 7px solid #a63532;
+  background-color: #fabbbb;
+}
+.container div.left {
+  grid-area: left;
+  display: grid;
+  grid-template-areas: "lbox1" "lbox2";
+  grid-template-rows: 1fr 1fr;
+  gap: 16px;
+  padding: 0;
+}
+.container div.lbox1{
+  grid-area: lbox1;
+  border: 7px solid #a63532;
+  background-color: #fabbbb;
+}
+.container div.lbox2{
+  grid-area: lbox2;
+  border: 7px solid #a63532;
+  background-color: #fabbbb;
+}
+.container div.footer {
+  grid-area: footer; 
+  display: grid;
+  margin: 7px;
+  margin-top: 17px;
+  border: 7px solid blue;
+  background-color: #add8e6;
+  grid-template-areas: "fbox1 fbox2 fbox3 fbox4";                      
+  grid-template-columns: 2fr 1fr 1fr 2fr; 
+}
+.container div.fbox1 {
+  margin: 10px;
+  grid-area: fbox1;
+  border: 7px solid #6a5acd;
+  background-color: #e2deff;
+}
+.container div.fbox2 {
+  margin: 10px;
+  margin-left: 0px;
+  margin-right: 8px;
+  grid-area: fbox2;
+  border: 7px solid #f78273;
+  background-color: #fcdab9;
+  font-size: 40px;
+  text-align: center;
+  line-height: 110px;
+}
+.container div.fbox3 {
+  margin: 10px;
+  margin-left: 0px;
+  margin-right: 8px;
+  grid-area: fbox3;
+  border: 7px solid #f78273;
+  background-color: #fcdab9;
+  font-size: 40px;
+  text-align: center;
+  line-height: 110px;
+}
+.container div.fbox4 {
+  margin: 10px;
+  margin-left: 0px;
+  margin-right: 8px; 
+  grid-area: fbox4;
+  border: 7px solid #6a5acd;
+  background-color: #e2deff;
+}
