@@ -16,7 +16,7 @@ body, html {
     "header header"
     "body body"
     "footer footer";
-  grid-template-rows: 1.5fr 2.5fr 1.5fr;
+  grid-template-rows: 1.3fr 2.8fr 1.3fr;
   gap: 10px;
   padding: 26px;
   margin: 0;
@@ -27,7 +27,7 @@ body, html {
   box-sizing: border-box;
 }
 .container div {
-  padding: 10px;
+  padding: 8px;
 }
 .container div.header {
   grid-area: header;
@@ -93,7 +93,7 @@ body, html {
   margin: 7px;
   margin-top: 17px;
   padding: 0;
-  height: 370px;
+  min-height: 300px;
 }
 .container div.right {
   grid-area: right;
@@ -122,7 +122,7 @@ body, html {
   grid-area: footer; 
   display: grid;
   margin: 7px;
-  margin-top: 17px;
+  margin-top: 14px;
   border: 7px solid blue;
   background-color: #add8e6;
   grid-template-areas: "fbox1 fbox2 fbox3 fbox4";                      

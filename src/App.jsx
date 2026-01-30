@@ -89,7 +89,7 @@ function Footer() {
   return (
     <div className="footer">
       <Fbox1 />
-      <Fbox2 subj_code="C-PCIT9"/>
+      <Fbox2 subj_code="C-PEITEL3"/>
       <Fbox3 section="IT3A"/>
       <Fbox4 />
     </div>
